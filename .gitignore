@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# Raw and intermediate data
+data/raw/
+data/processed/backup_before_evi_fix/
+data/processed/batch_parts/
+data/processed/batch_parts_before_evi_fix/
+
+# Keep final datasets and validation reports
+.DS_Store
+.pytest_cache/
+# Local intermediate processing files
+data/processed/

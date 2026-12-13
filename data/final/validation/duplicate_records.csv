@@ -1,0 +1,1 @@
+district,month,NDVI,EVI,NDWI,scene_count,mean_temperature_c,total_precipitation_mm,total_et0_mm,max_wind_speed_kmh,observation_days,latitude,longitude,year,month_number,monsoon_month,month_sin,month_cos,water_balance_mm,precipitation_et0_ratio,NDVI_lag1,NDVI_change,EVI_lag1,EVI_change,NDWI_lag1,NDWI_change

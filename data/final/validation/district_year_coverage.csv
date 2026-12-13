@@ -1,0 +1,61 @@
+district,year,records,months_collected,expected_records,complete_season
+Agra,2021,4,"6, 7, 8, 9",4,True
+Agra,2022,4,"6, 7, 8, 9",4,True
+Agra,2023,4,"6, 7, 8, 9",4,True
+Agra,2024,4,"6, 7, 8, 9",4,True
+Aligarh,2021,4,"6, 7, 8, 9",4,True
+Aligarh,2022,4,"6, 7, 8, 9",4,True
+Aligarh,2023,4,"6, 7, 8, 9",4,True
+Aligarh,2024,4,"6, 7, 8, 9",4,True
+Ayodhya,2021,4,"6, 7, 8, 9",4,True
+Ayodhya,2022,4,"6, 7, 8, 9",4,True
+Ayodhya,2023,4,"6, 7, 8, 9",4,True
+Ayodhya,2024,4,"6, 7, 8, 9",4,True
+Bareilly,2021,4,"6, 7, 8, 9",4,True
+Bareilly,2022,4,"6, 7, 8, 9",4,True
+Bareilly,2023,4,"6, 7, 8, 9",4,True
+Bareilly,2024,4,"6, 7, 8, 9",4,True
+Etawah,2021,4,"6, 7, 8, 9",4,True
+Etawah,2022,4,"6, 7, 8, 9",4,True
+Etawah,2023,4,"6, 7, 8, 9",4,True
+Etawah,2024,4,"6, 7, 8, 9",4,True
+Gautam Buddha Nagar,2021,4,"6, 7, 8, 9",4,True
+Gautam Buddha Nagar,2022,4,"6, 7, 8, 9",4,True
+Gautam Buddha Nagar,2023,4,"6, 7, 8, 9",4,True
+Gautam Buddha Nagar,2024,4,"6, 7, 8, 9",4,True
+Ghaziabad,2021,4,"6, 7, 8, 9",4,True
+Ghaziabad,2022,4,"6, 7, 8, 9",4,True
+Ghaziabad,2023,4,"6, 7, 8, 9",4,True
+Ghaziabad,2024,4,"6, 7, 8, 9",4,True
+Gorakhpur,2021,4,"6, 7, 8, 9",4,True
+Gorakhpur,2022,4,"6, 7, 8, 9",4,True
+Gorakhpur,2023,4,"6, 7, 8, 9",4,True
+Gorakhpur,2024,4,"6, 7, 8, 9",4,True
+Jhansi,2021,4,"6, 7, 8, 9",4,True
+Jhansi,2022,4,"6, 7, 8, 9",4,True
+Jhansi,2023,4,"6, 7, 8, 9",4,True
+Jhansi,2024,4,"6, 7, 8, 9",4,True
+Kanpur Nagar,2021,4,"6, 7, 8, 9",4,True
+Kanpur Nagar,2022,4,"6, 7, 8, 9",4,True
+Kanpur Nagar,2023,4,"6, 7, 8, 9",4,True
+Kanpur Nagar,2024,4,"6, 7, 8, 9",4,True
+Lucknow,2021,4,"6, 7, 8, 9",4,True
+Lucknow,2022,4,"6, 7, 8, 9",4,True
+Lucknow,2023,4,"6, 7, 8, 9",4,True
+Lucknow,2024,4,"6, 7, 8, 9",4,True
+Mathura,2021,4,"6, 7, 8, 9",4,True
+Mathura,2022,4,"6, 7, 8, 9",4,True
+Mathura,2023,4,"6, 7, 8, 9",4,True
+Mathura,2024,4,"6, 7, 8, 9",4,True
+Meerut,2021,4,"6, 7, 8, 9",4,True
+Meerut,2022,4,"6, 7, 8, 9",4,True
+Meerut,2023,4,"6, 7, 8, 9",4,True
+Meerut,2024,4,"6, 7, 8, 9",4,True
+Prayagraj,2021,4,"6, 7, 8, 9",4,True
+Prayagraj,2022,4,"6, 7, 8, 9",4,True
+Prayagraj,2023,4,"6, 7, 8, 9",4,True
+Prayagraj,2024,4,"6, 7, 8, 9",4,True
+Varanasi,2021,4,"6, 7, 8, 9",4,True
+Varanasi,2022,4,"6, 7, 8, 9",4,True
+Varanasi,2023,4,"6, 7, 8, 9",4,True
+Varanasi,2024,4,"6, 7, 8, 9",4,True
